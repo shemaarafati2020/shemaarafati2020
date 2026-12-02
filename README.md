@@ -28,6 +28,7 @@ Currently Exploring:
 /* Tech Passion Zone */
 Innovation • Clean Code • Component-Driven UI • Impactful Technology
 ```
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=shemaarafati2020&theme=0)](https://git-wrapped.com/profiles/shemaarafati2020)
 
 Search on Google or ask AI about:
 
